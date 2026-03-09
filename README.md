@@ -98,8 +98,14 @@ Principais componentes do Scikit-learn usados no projeto:
 
 ```bash
 .
-├── main.py
-└── README.md
+├── main.py                
+├── pyproject.toml     
+├── README.md          
+└── src/
+    ├── config.py        
+    ├── data.py           
+    ├── pipeline.py      
+    └── evaluation.py   
 ```
 
 ---
